@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Briz Practice Exercise rah </title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fdf6f6; 
+      color: #3b3b3b;
+      margin: 30px;
+    }
+    h1 {
+      text-align: center;
+      color: #6b8e23; 
+    }
+  </style>
+  <script>
+    // Write a JavaScript function that responds to a double-click on the 2nd paragraph 
+    // by displaying an alert box with the message "You double clicked the 2nd paragraph!".
+    function doubleClickSecondPara() {
+      alert("You double clicked the 2nd paragraph!");
+    }
+
+    // Write a JavaScript function that runs when the page loads. 
+    // When the page loads, an alert box saying "Welcome to my page!".
+    function pageLoadAlert() {
+      alert("Welcome to my page!");
+    }
+
+    // Function to change background color of 1st paragraph on mouse enter
+    function changeFirstParaColor() {
+      document.getElementById("para1").style.backgroundColor = "#a7c957"; 
+    }
+
+    // Function to change background color of 3rd paragraph when mouse enters 1st paragraph
+    function changeThirdParaColor() {
+      document.getElementById("para3").style.backgroundColor = "#ffb3c6"; 
+    }
+
+    // Function for unique event handler on 4th paragraph (onmouseover)
+    function hoverFourthPara() {
+      document.getElementById("para4").style.backgroundColor = "#caffbf"; 
+    }
+  </script>
+</head>
+<body onload="pageLoadAlert()">
+  <h1>I luv Matcha Strawberry </h1>
+
+  <p id="para1" onmouseenter="changeFirstParaColor(); changeThirdParaColor();">
+    This is the first paragraph. Hover over me to change my background to matcha green and the third paragraph to strawberry pink.
+  </p>
+
+  <p id="para2" ondblclick="doubleClickSecondPara()">
+    This is the second paragraph. Double-click me to see the alert box message.
+  </p>
+
+  <p id="para3">
+    This is the third paragraph. Its background changes when you hover over the first paragraph.
+  </p>
+
+  <p id="para4" onmouseover="hoverFourthPara()">
+    This is the fourth paragraph. Hover over me to change my background to a minty green.
+  </p>
+</body>
+</html>
